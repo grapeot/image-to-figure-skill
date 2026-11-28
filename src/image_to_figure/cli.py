@@ -534,7 +534,8 @@ def build_parser() -> JsonArgParser:
     paid.add_argument("--budget", type=float,
                       help="USD cap for this work directory (default $IMG2FIG_BUDGET_USD, else 5)")
     img = JsonArgParser(add_help=False)
-    img.add_argument("--quality", default="high", help="low|medium|high|xhigh|max (default high; xhigh/max need a gpt-image-2.5 model)")
+    img.add_argument("--quality", default="high",
+                     help="low|medium|high|xhigh|max (default high; xhigh/max need a gpt-image-2.5 model)")
     img.add_argument("--image-model", help=f"default $IMG2FIG_IMAGE_MODEL or {images.DEFAULT_MODEL}")
     img.add_argument("--prompt-file", help="use this prompt instead of the built-in template")
     img.add_argument("--out", help="output path (default: next version in the work directory)")
